@@ -1,0 +1,4 @@
+# Synthetic example only — a private lab range used in the docs/tests.
+# 192.168.56.0/24 is documentation-style lab space. Replace with the
+# address range of a lab network you own or are authorised to test.
+192.168.56.0/24
